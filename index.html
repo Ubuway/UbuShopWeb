@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UbuShop | Космический Маркетплейс</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <!-- Фон с частицами -->
+    <div id="particles-js"></div>
+    
+    <!-- Загрузочный экран -->
+    <div id="loading-screen" class="loading-screen active">
+        <div class="loading-content">
+            <div class="cosmic-loader">
+                <div class="orbital">
+                    <div class="planet"></div>
+                    <div class="moon"></div>
+                </div>
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring delay-1"></div>
+                <div class="pulse-ring delay-2"></div>
+            </div>
+            <div class="brand-title">
+                <h1 class="nebula-text">UbuShop</h1>
+                <p class="powered-by">powered by <span class="ubuway-gradient">Ubuway</span></p>
+            </div>
+            <div class="loading-subtitle">
+                <span class="typing-text">Загрузка космического маркетплейса...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Контейнер для контента -->
+    <div id="app" class="app-container"></div>
+
+    <!-- Уведомления -->
+    <div id="notification-container"></div>
+
+    <!-- Кнопка переключения Telegram -->
+    <div id="telegram-toggle" class="telegram-toggle hidden">
+        <button class="tg-toggle-btn" onclick="switchToTelegram()">
+            <i class="fab fa-telegram"></i>
+            <span>Открыть в Telegram</span>
+        </button>
+    </div>
+
+    <!-- Быстрые действия -->
+    <div class="quick-actions hidden">
+        <button class="quick-btn quick-btn-sell" onclick="app.showSellModal()" title="Продать">
+            <i class="fas fa-plus"></i>
+        </button>
+        <button class="quick-btn quick-btn-refresh" onclick="app.refreshContent()" title="Обновить">
+            <i class="fas fa-sync-alt"></i>
+        </button>
+        <button class="quick-btn quick-btn-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Наверх">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
